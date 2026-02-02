@@ -1,16 +1,27 @@
-## Hi there 👋
+# Merhaba, ben Nisanur! 👋
 
-<!--
-**nisanurhrmn1/nisanurhrmn1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Bilgisayar Mühendisliği Öğrencisi | AI, Sağlık Teknolojileri & Savunma Sanayii
+Siirt Üniversitesi 3. sınıf öğrencisi olarak, teknolojinin kritik alanlarında çözüm üretmeye odaklanıyorum. Özellikle **derin öğrenme** tekniklerinin **onkoloji** teşhis sistemlerine uygulanması ve **savunma sanayii** standartlarında yazılım geliştirme süreçleri üzerinde çalışıyorum.
 
-Here are some ideas to get you started:
+- 🔭 **Odak Alanım:** Sağlıkta Yapay Zeka (Onkoloji Veri Analizi) ve Savunma Sistemleri Algoritmaları.
+- 🚀 **Hedefim:** Yüksek hassasiyet gerektiren projelerde (Yapay Zeka Destekli Erken Uyarı Sistemleri vb.) aktif rol almak.
+- 🌱 **Şu An:** Derin öğrenme modelleri ve gelişmiş algoritma analizi üzerine kendimi geliştiriyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Teknik Yetkinlikler
+- **Yapay Zeka & Sağlık:** TensorFlow, Keras, Görüntü İşleme (Onkoloji veri setleri analizi).
+- **Savunma & Yazılım:** Java (Android), Python, C++, Algoritma Analizi (AVL, Huffman).
+- **Ağ Teknolojileri:** Cisco Paket İzleme (VLAN, EIGRP, DHCP).
+
+---
+
+### 📂 Öne Çıkan Projeler
+* **Onkoloji AI:** Kanser teşhis süreçlerini hızlandırmaya yönelik derin öğrenme çalışmaları.
+* **WordSense:** Android tabanlı, Java ile geliştirilmiş İngilizce kelime öğrenme uygulaması.
+
+---
+
+### 📫 Bana Ulaşın
+- LinkedIn: https://www.linkedin.com/in/nisanur-harman-99b96a284/
+- E-posta: nisanurharman1951@gmail.com
